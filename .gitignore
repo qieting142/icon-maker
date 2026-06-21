@@ -1,0 +1,8 @@
+# 构建产物（单文件离线版，由 build.js 生成）
+icon-maker.html
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
